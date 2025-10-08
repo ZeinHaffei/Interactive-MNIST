@@ -27,7 +27,7 @@ A user-friendly interactive app that lets you **draw a digit (0-9)** in a grid a
 1. **Clone this repo:**
 
    ```bash
-   git clone https://github.com/your-ZeinHaffei/mnist-live-predictor.git
+   git clone https://github.com/ZeinHaffei/mnist-live-predictor.git
    cd mnist-live-predictor
    ```
 

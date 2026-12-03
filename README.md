@@ -1,10 +1,10 @@
-# Live MNIST Digit Predictor 🎨🔢
+# Live MNIST Digit Predictor
 
 A user-friendly interactive app that lets you **draw a digit (0-9)** in a grid and instantly see how a neural network (CNN, trained on MNIST) predicts what number you wrote—complete with real-time probability graphs!
 
 ---
 
-## ✨ Features
+## Features
 
 - **Interactive Drawing:** Draw a digit with your mouse in a 28×28 pixel grid.
 - **Live Prediction:** The neural network predicts your digit every 0.3 seconds.
@@ -15,14 +15,14 @@ A user-friendly interactive app that lets you **draw a digit (0-9)** in a grid a
 
 ---
 
-## 🖼️ Preview
+## Preview
 ![1](https://raw.githubusercontent.com/ZeinHaffei/Interactive-MNIST/main/assets/1.png)
 
 ![5](https://raw.githubusercontent.com/ZeinHaffei/Interactive-MNIST/main/assets/5.png)
 
 ---
 
-## 🚀 Installation
+## Installation
 
 1. **Clone this repo:**
 
@@ -48,7 +48,7 @@ A user-friendly interactive app that lets you **draw a digit (0-9)** in a grid a
 
 ---
 
-## 🕹️ Usage
+## Usage
 
 ```bash
 python mnist_gui.py
@@ -60,7 +60,7 @@ python mnist_gui.py
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 - If `mnist_model.h5` (trained model) exists, loads it for fast startup.
 - If not, automatically trains a small CNN on the MNIST dataset (\~3 epochs, takes \~1-2 minutes), then saves the model for next time.
@@ -68,7 +68,7 @@ python mnist_gui.py
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 - Python 3.7+
 - [TensorFlow](https://www.tensorflow.org/) (`pip install tensorflow`)
@@ -79,7 +79,7 @@ See [`requirements.txt`](requirements.txt) for details.
 
 ---
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 - **Slow startup?**\
   The first run trains the model if `mnist_model.h5` is missing. You can reuse the saved model next time.
@@ -90,13 +90,13 @@ See [`requirements.txt`](requirements.txt) for details.
 
 ---
 
-## 🧑‍💻 Author
+## Author
 
 - [Zein Al Haffei](https://github.com/ZeinHaffei)
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
 
